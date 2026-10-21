@@ -1,0 +1,39 @@
+baseurl = "https://fourbranches.dev/"
+title = "Four Branches"
+theme = "hugo-coder"
+locale = "en"
+defaultcontentlanguage = "en"
+
+[pagination]
+pagerSize = 20
+
+[markup.highlight]
+style = "github-dark"
+
+[params]
+  author = "Jay Cooney"
+  info = "Software Engineer"
+  description = "Four Branches"
+  keywords = "blog,developer,personal"
+
+  since = 2026
+
+  colorScheme = "auto"
+  hidecolorschemetoggle = false
+
+[taxonomies]
+  category = "categories"
+  series = "series"
+  tag = "tags"
+  author = "authors"
+
+[[params.social]]
+  name = "Github"
+  icon = "fa-brands fa-github fa-2x"
+  weight = 1
+  url = "https://github.com/jcooney/"
+
+[[menu.main]]
+  name = "Posts"
+  weight = 1
+  url = "/posts/"
