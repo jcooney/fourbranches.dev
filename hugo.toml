@@ -1,5 +1,5 @@
-baseurl = "https://fourbranches.dev/"
-title = "Four Branches"
+baseurl = "https://www.jayeffsee.com"
+title = "jayeffsee"
 theme = "hugo-coder"
 locale = "en"
 defaultcontentlanguage = "en"
@@ -13,10 +13,16 @@ style = "github-dark"
 [params]
   author = "Jay Cooney"
   info = "Software Engineer"
-  description = "Four Branches"
-  keywords = "blog,developer,personal"
+  description = "Dev site for Jay Cooney"
+  keywords = "blog,developer,personal,resume,cv"
 
-  since = 2026
+  faviconSVG = "/img/favicon.svg"
+  favicon_32 = "/img/favicon-32x32.png"
+  favicon_16 = "/img/favicon-16x16.png"
+
+  since = 2019
+
+  enableTwemoji = true
 
   colorScheme = "auto"
   hidecolorschemetoggle = false
@@ -27,13 +33,14 @@ style = "github-dark"
   tag = "tags"
   author = "authors"
 
+# Social links
 [[params.social]]
   name = "Github"
   icon = "fa-brands fa-github fa-2x"
   weight = 1
   url = "https://github.com/jcooney/"
-
-[[menu.main]]
-  name = "Posts"
-  weight = 1
-  url = "/posts/"
+[[params.social]]
+  name = "LinkedIn"
+  icon = "fa-brands fa-linkedin fa-2x"
+  weight = 3
+  url = "https://www.linkedin.com/in/jayeffsee/"
