@@ -1,0 +1,19 @@
+{{ if .Site.Params.about.enable | default false }}
+{{- $about := .Site.Language.Params.about | default .Site.Params.about -}}
+<section id="about" class="py-0 py-sm-4">
+    <div class="container bg-transparent">
+        <div class="bg-transparent row justify-content-center px-3 py-4">
+            <div class="col-12 col-lg-8 content">
+                {{ $about.content | markdownify }}
+                {{ if .Site.Params.about.skills.enable }}
+                <ul>
+                    {{ range .Site.Params.about.skills.items }}
+                    <li>{{ . | markdownify }}</li>
+                    {{ end }}
+                </ul>
+                {{ end }}
+            </div>
+        </div>
+    </div>
+</section>
+{{ end }}

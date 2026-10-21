@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 145 145" role="img" aria-label="Four Branches logo">
+	<rect fill="#60B0C9" width="145" height="145"/>
+	<!-- ground -->
+	<path fill="#4E9AB3" d="M0,122 Q72.5,112 145,122 V145 H0 Z"/>
+	<!-- trunk -->
+	<path fill="#5A3017" d="M65,125 L68,84 L77,84 L80,125 Z"/>
+	<path fill="#4A2612" d="M72.5,125 L72.5,84 L77,84 L80,125 Z"/>
+	<!-- four branches -->
+	<g fill="none" stroke="#5A3017" stroke-width="5" stroke-linecap="round">
+		<path d="M72.5,88 C60,82 46,76 36,66"/>
+		<path d="M72.5,88 C66,70 58,52 52,38"/>
+		<path d="M72.5,88 C79,70 87,52 93,38"/>
+		<path d="M72.5,88 C85,82 99,76 109,66"/>
+	</g>
+	<!-- leaf clusters, light + shaded half -->
+	<g>
+		<circle fill="#7BC47F" cx="33" cy="62" r="13"/>
+		<path fill="#5FAE66" d="M33,75 A13,13 0 0 0 46,62 A13,13 0 0 1 33,75 Z"/>
+		<circle fill="#7BC47F" cx="49" cy="33" r="13"/>
+		<path fill="#5FAE66" d="M49,46 A13,13 0 0 0 62,33 A13,13 0 0 1 49,46 Z"/>
+		<circle fill="#7BC47F" cx="96" cy="33" r="13"/>
+		<path fill="#5FAE66" d="M96,46 A13,13 0 0 0 109,33 A13,13 0 0 1 96,46 Z"/>
+		<circle fill="#7BC47F" cx="112" cy="62" r="13"/>
+		<path fill="#5FAE66" d="M112,75 A13,13 0 0 0 125,62 A13,13 0 0 1 112,75 Z"/>
+	</g>
+</svg>

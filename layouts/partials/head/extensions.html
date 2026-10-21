@@ -1,0 +1,25 @@
+<style>
+  /* Hero sizes to its content instead of filling the whole viewport */
+  section#hero { min-height: auto; padding: 4rem 0 3rem; }
+
+  /* Skills sit on one line when there is room, and wrap on narrow screens */
+  section#about ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0 2rem;
+    overflow: visible;
+  }
+  section#about ul li { white-space: nowrap; }
+  section#about .content { overflow-wrap: anywhere; }
+</style>
+<style>
+  /* No "Hello, I'm" eyebrow above the name */
+  section#hero .subtitle { display: none; }
+</style>
+<style>
+  /* Light mode: subtle dark outline keeps the teal text legible */
+  body:not(.dark) section#hero h1 {
+    -webkit-text-stroke: 3px rgba(20, 50, 65, 0.75);
+    paint-order: stroke fill;
+  }
+</style>

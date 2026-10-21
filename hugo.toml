@@ -1,46 +1,83 @@
-baseurl = "https://www.jayeffsee.com"
-title = "jayeffsee"
-theme = "hugo-coder"
-locale = "en"
-defaultcontentlanguage = "en"
-
-[pagination]
-pagerSize = 20
-
-[markup.highlight]
-style = "github-dark"
+baseURL = "https://fourbranches.dev/"
+title = "Four Branches"
+theme = "hugo-profile"
+languageCode = "en-gb"
+defaultContentLanguage = "en"
 
 [params]
-  author = "Jay Cooney"
-  info = "Software Engineer"
-  description = "Dev site for Jay Cooney"
-  keywords = "blog,developer,personal,resume,cv"
+  title = "Four Branches"
+  description = "Independent software consultancy"
+  favicon = "/fav.png"
+  animate = true
+  copyright = "Four Branches."
 
-  faviconSVG = "/img/favicon.svg"
-  favicon_32 = "/img/favicon-32x32.png"
-  favicon_16 = "/img/favicon-16x16.png"
+  [params.color]
+    primaryColor = "#60B0C9"
 
-  since = 2019
+  [params.navbar]
+    brandName = "Four Branches"
+    showBrandLogo = false
+    disableSearch = true
+    [params.navbar.menus]
+      disableAbout = true
+      disableExperience = true
+      disableEducation = true
+      disableProjects = true
+      disableAchievements = true
+      disableContact = true
 
-  enableTwemoji = true
+  [params.hero]
+    enable = true
+    intro = "Hello, I'm"
+    title = "Jay Cooney."
+    subtitle = "Independent software consultant"
+    content = "I help teams design, build and ship reliable software, from first prototype to production."
+    image = "/images/hero.svg"
+    [params.hero.bottomImage]
+      enable = false
+    [params.hero.button]
+      enable = false
+    [params.hero.socialLinks]
+      [[params.hero.socialLinks.fontAwesomeIcons]]
+        icon = "fab fa-github"
+        url = "https://github.com/jcooney/"
+      [[params.hero.socialLinks.fontAwesomeIcons]]
+        icon = "fab fa-linkedin"
+        url = "https://www.linkedin.com/in/jayeffsee/"
 
-  colorScheme = "auto"
-  hidecolorschemetoggle = false
+  [params.about]
+    enable = false
+    title = "About"
+    content = """
+Four Branches is my independent software consultancy. I work with small teams and growing businesses to turn ideas into dependable systems.
 
-[taxonomies]
-  category = "categories"
-  series = "series"
-  tag = "tags"
-  author = "authors"
+Clear communication, pragmatic engineering and no surprises.
+"""
+    [params.about.skills]
+      enable = true
+      title = "Areas of focus"
+      items = ["Distributed systems", "Backend engineering", "Cloud and platform engineering"]
 
-# Social links
-[[params.social]]
-  name = "Github"
-  icon = "fa-brands fa-github fa-2x"
-  weight = 1
-  url = "https://github.com/jcooney/"
-[[params.social]]
-  name = "LinkedIn"
-  icon = "fa-brands fa-linkedin fa-2x"
-  weight = 3
-  url = "https://www.linkedin.com/in/jayeffsee/"
+  [params.experience]
+    enable = false
+  [params.education]
+    enable = false
+  [params.projects]
+    enable = false
+  [params.achievements]
+    enable = false
+
+  [params.contact]
+    enable = true
+    btnName = "jay@fourbranches.dev"
+    btnLink = "mailto:jay@fourbranches.dev"
+
+  [params.footer]
+    [params.footer.recentPosts]
+      enable = false
+    [params.footer.socialNetworks]
+      github = "https://github.com/jcooney/"
+      linkedin = "https://www.linkedin.com/in/jayeffsee/"
+
+  [params.terms]
+    copyright = "All rights reserved"

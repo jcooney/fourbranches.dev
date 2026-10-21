@@ -1,0 +1,7 @@
+{{ if .Site.Params.contact.enable | default false }}
+<section id="contact" class="py-4">
+    <div class="container text-center">
+        <a href="{{ .Site.Params.contact.btnLink }}" class="btn">{{ .Site.Params.contact.btnName }}</a>
+    </div>
+</section>
+{{ end }}
