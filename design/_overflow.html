@@ -1,0 +1,14 @@
+<!doctype html><body><script>
+const out=[];let pending=0;
+for(const w of [390,600,800,1100,1440]){
+  const f=document.createElement('iframe');f.style.cssText=`width:${w}px;height:900px;border:0;position:absolute;left:0;top:0`;
+  f.src='/';pending++;
+  f.onload=()=>setTimeout(()=>{
+    const d=f.contentDocument,e=d.documentElement,bad=[];
+    d.querySelectorAll('body *').forEach(el=>{const s=getComputedStyle(el);
+      if(el.scrollWidth>el.clientWidth+1&&/auto|scroll/.test(s.overflowX)&&el.clientWidth>0)bad.push(el.tagName+'.'+el.className+'#'+el.id+` sw${el.scrollWidth}/cw${el.clientWidth}`)});
+    out.push(`w${w}: doc sw${e.scrollWidth}/cw${e.clientWidth} h${e.scrollHeight}; scrollers=${bad.join(' | ')||'none'}`);
+    if(--pending==0)document.title='DONE::'+out.join('\n');
+  },1500);
+  document.body.appendChild(f);}
+</script>

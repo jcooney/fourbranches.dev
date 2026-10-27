@@ -7,6 +7,7 @@ defaultContentLanguage = "en"
 [params]
   title = "Four Branches"
   description = "Independent software consultancy"
+  images = ["images/og.png"]
   favicon = "/fav.png"
   animate = true
   copyright = "Four Branches."

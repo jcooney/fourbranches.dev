@@ -17,9 +17,27 @@
   section#hero .subtitle { display: none; }
 </style>
 <style>
-  /* Light mode: subtle dark outline keeps the teal text legible */
+  /* Hero type keeps scaling below 500px, where 8vw fell under the old 40px floor
+     and pinned h1 and h2 to the same size on every phone */
+  section#hero h1 { font-size: clamp(2.25rem, 0.3rem + 7.6vw, 5rem); }
+  section#hero h2 { font-size: clamp(1.375rem, -0.4rem + 9vw, 3.75rem); }
+</style>
+<style>
+  /* No nav menus are enabled, so the theme toggle sits inline at every width
+     instead of hiding behind a hamburger */
+  header .navbar .navbar-toggler { display: none; }
+  header .navbar .navbar-collapse {
+    display: flex !important;
+    flex-basis: auto;
+    flex-grow: 0;
+  }
+</style>
+<style>
+  /* Light mode: subtle dark outline keeps the teal text legible.
+     0.0375em is the original 3px at the 80px desktop maximum. */
   body:not(.dark) section#hero h1 {
-    -webkit-text-stroke: 3px rgba(20, 50, 65, 0.75);
+    -webkit-text-stroke-width: max(1.5px, 0.0375em);
+    -webkit-text-stroke-color: rgba(20, 50, 65, 0.75);
     paint-order: stroke fill;
   }
 </style>
