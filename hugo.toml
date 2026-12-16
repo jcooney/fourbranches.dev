@@ -6,7 +6,7 @@ defaultContentLanguage = "en"
 
 [params]
   title = "Four Branches"
-  description = "Independent software consultancy"
+  description = "Software consultancy"
   images = ["images/og.png"]
   favicon = "/fav.png"
   animate = true
@@ -30,27 +30,20 @@ defaultContentLanguage = "en"
   [params.hero]
     enable = true
     intro = "Hello, I'm"
-    title = "Jay Cooney."
-    subtitle = "Independent software consultant"
-    content = "I help teams design, build and ship reliable software, from first prototype to production."
+    title = "Four Branches."
+    subtitle = "Software consultancy"
+    content = "We help teams design, build and ship reliable software, from first prototype to production."
     image = "/images/hero.svg"
     [params.hero.bottomImage]
       enable = false
     [params.hero.button]
       enable = false
-    [params.hero.socialLinks]
-      [[params.hero.socialLinks.fontAwesomeIcons]]
-        icon = "fab fa-github"
-        url = "https://github.com/jcooney/"
-      [[params.hero.socialLinks.fontAwesomeIcons]]
-        icon = "fab fa-linkedin"
-        url = "https://www.linkedin.com/in/jayeffsee/"
 
   [params.about]
     enable = true
     title = "About"
     content = """
-Four Branches is my independent software consultancy. I have spent 15+ years building backend systems in Go and Java across fintech, energy and the public sector, and I now work with small teams and growing businesses to turn ideas into dependable systems.
+Four Branches is a software consultancy. We help small teams and growing businesses turn ideas into dependable systems, drawing on deep experience in regulated, high-volume environments across fintech, energy and the public sector.
 
 Clear communication, pragmatic engineering and no surprises.
 """
@@ -61,45 +54,45 @@ Clear communication, pragmatic engineering and no surprises.
 
   [params.consulting]
     enable = true
-    servicesTitle = "What I do"
+    servicesTitle = "What we do"
     workTitle = "Selected work"
-    approachTitle = "How I work"
+    approachTitle = "How we work"
 
     [[params.consulting.services]]
       title = "Distributed backend systems"
-      text = "Design and delivery of services in Go and Java. Event-driven architecture, CQRS, transactional outbox and event sourcing, where consistency matters more than convenience."
+      text = "We design and deliver services in Go and Java, using event-driven patterns such as CQRS, transactional outbox and event sourcing where consistency matters."
     [[params.consulting.services]]
       title = "Payments and financial workflows"
-      text = "Billing, authorisation and reconciliation for high-volume, financially sensitive systems. Third-party payment integrations built with idempotency, retries and failure recovery from day one."
+      text = "Billing, authorisation and reconciliation for high-volume, financially sensitive systems, with payment integrations built for idempotency, retries and failure recovery from day one."
     [[params.consulting.services]]
       title = "Cloud and platform engineering"
-      text = "Containerised services on AWS, with Terraform, Docker and CI/CD. Monitoring, alerting, SLOs and incident response so production stays boring."
+      text = "Containerised services on AWS with Terraform, Docker and CI/CD, backed by monitoring, alerting, SLOs and incident response, so production stays boring."
     [[params.consulting.services]]
       title = "Technical leadership"
-      text = "Architecture guidance, design reviews and mentoring for your engineers, including practical AI-assisted development workflows that speed up delivery without lowering the bar."
+      text = "Architecture guidance, design reviews and mentoring for your engineers, including practical AI-assisted workflows that speed up delivery without lowering the bar."
 
     [[params.consulting.work]]
       sector = "EV charging platform"
-      text = "Led backend design for charging, billing and financial reconciliation. Scaled core services to a 10x increase in transaction volume while holding 99.99% availability."
+      text = "Backend design for charging, billing and financial reconciliation. Core services scaled to a 10x increase in transaction volume while holding 99.99% availability."
     [[params.consulting.work]]
       sector = "Government background-checking service"
-      text = "Stabilised a live, regulated microservice platform as it moved from an external supplier to in-house ownership. Took charge of incident response and improved diagnostics across services."
+      text = "A live, regulated microservice platform stabilised as it moved from an external supplier to in-house ownership, with incident response and diagnostics improved across services."
     [[params.consulting.work]]
       sector = "Legacy-to-cloud migration"
-      text = "Turned proof-of-concept systems into production microservices on Kubernetes, and built the migration tooling to move legacy analyst data into the new domain model."
+      text = "Proof-of-concept systems turned into production microservices on Kubernetes, with migration tooling to move legacy data into the new domain model."
     [[params.consulting.work]]
       sector = "Secure identity integration"
-      text = "Evaluated serverless options and delivered a working reference implementation of mutual TLS between AWS accounts over PrivateLink, with the trade-offs documented for the client."
+      text = "Serverless options evaluated and a working reference implementation delivered for mutual TLS between AWS accounts over PrivateLink, with trade-offs documented."
 
     [[params.consulting.approach]]
       title = "Hands-on"
-      text = "I write and ship code alongside your team rather than handing over slides."
+      text = "We write and ship code alongside your team rather than handing over slides."
     [[params.consulting.approach]]
       title = "Straightforward"
       text = "Plain-spoken advice, honest estimates and regular updates, so you always know where things stand."
     [[params.consulting.approach]]
       title = "Built to hand over"
-      text = "Documented decisions, sensible tooling and mentoring, so your team can own what I build."
+      text = "Documented decisions, sensible tooling and mentoring, so your team can own what we build."
 
   [params.experience]
     enable = false
@@ -118,9 +111,5 @@ Clear communication, pragmatic engineering and no surprises.
   [params.footer]
     [params.footer.recentPosts]
       enable = false
-    [params.footer.socialNetworks]
-      github = "https://github.com/jcooney/"
-      linkedin = "https://www.linkedin.com/in/jayeffsee/"
-
   [params.terms]
     copyright = "All rights reserved"

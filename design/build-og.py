@@ -28,7 +28,7 @@ RIGHT_EDGE = 1140  # keep text inside the safe area
 # (text, x, baseline y, font size, fill)
 CARD = [
     ("Four Branches", 450, 285, 86, "#19323D"),
-    ("Independent software consultancy", 450, 383, 36, "#4A5B63"),
+    ("Software consultancy", 450, 383, 36, "#4A5B63"),
     ("jay@fourbranches.dev", 450, 447, 30, "#2C7D96"),
 ]
 
