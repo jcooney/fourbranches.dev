@@ -1,0 +1,44 @@
+{{ with .Site.Params.consulting }}
+{{ if .enable }}
+{{ $c := . }}
+<section id="services" class="consulting py-4">
+  <div class="container">
+    <h2 class="text-center">{{ $c.servicesTitle }}</h2>
+    <div class="row">
+      {{ range $c.services }}
+      <div class="col-12 col-md-6 mb-4"><div class="card-box h-100">
+        <h3>{{ .title }}</h3>
+        <p>{{ .text }}</p>
+      </div></div>
+      {{ end }}
+    </div>
+  </div>
+</section>
+<section id="work" class="consulting py-4">
+  <div class="container">
+    <h2 class="text-center">{{ $c.workTitle }}</h2>
+    <div class="row">
+      {{ range $c.work }}
+      <div class="col-12 col-md-6 mb-4"><div class="card-box h-100">
+        <h3>{{ .sector }}</h3>
+        <p>{{ .text }}</p>
+      </div></div>
+      {{ end }}
+    </div>
+  </div>
+</section>
+<section id="approach" class="consulting py-4">
+  <div class="container">
+    <h2 class="text-center">{{ $c.approachTitle }}</h2>
+    <div class="row">
+      {{ range $c.approach }}
+      <div class="col-12 col-md-4 mb-4"><div class="card-box h-100">
+        <h3>{{ .title }}</h3>
+        <p>{{ .text }}</p>
+      </div></div>
+      {{ end }}
+    </div>
+  </div>
+</section>
+{{ end }}
+{{ end }}
