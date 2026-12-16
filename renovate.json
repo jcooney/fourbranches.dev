@@ -19,7 +19,7 @@
         "/(^|/)build\\.sh$/"
       ],
       "matchStrings": [
-        "^\\s*HUGO_VERSION=(?<currentValue>[0-9][^\\s]*)\\s*$"
+        "\\bHUGO_VERSION=(?<currentValue>[0-9][^\\s]*)"
       ],
       "depNameTemplate": "gohugoio/hugo",
       "datasourceTemplate": "github-releases",
@@ -32,7 +32,7 @@
         "/(^|/)build\\.sh$/"
       ],
       "matchStrings": [
-        "^\\s*DART_SASS_VERSION=(?<currentValue>[0-9][^\\s]*)\\s*$"
+        "\\bDART_SASS_VERSION=(?<currentValue>[0-9][^\\s]*)"
       ],
       "depNameTemplate": "sass/dart-sass",
       "datasourceTemplate": "github-releases"
@@ -44,7 +44,7 @@
         "/(^|/)build\\.sh$/"
       ],
       "matchStrings": [
-        "^\\s*GO_VERSION=(?<currentValue>[0-9][^\\s]*)\\s*$"
+        "\\bGO_VERSION=(?<currentValue>[0-9][^\\s]*)"
       ],
       "depNameTemplate": "go",
       "datasourceTemplate": "golang-version"
@@ -56,7 +56,7 @@
         "/(^|/)build\\.sh$/"
       ],
       "matchStrings": [
-        "^\\s*NODE_VERSION=(?<currentValue>[0-9][^\\s]*)\\s*$"
+        "\\bNODE_VERSION=(?<currentValue>[0-9][^\\s]*)"
       ],
       "depNameTemplate": "node",
       "datasourceTemplate": "node-version"
