@@ -105,8 +105,8 @@ Clear communication, pragmatic engineering and no surprises.
 
   [params.contact]
     enable = true
-    btnName = "jay@fourbranches.dev"
-    btnLink = "mailto:jay@fourbranches.dev"
+    btnName = "hello@fourbranches.dev"
+    btnLink = "mailto:hello@fourbranches.dev"
 
   [params.footer]
     [params.footer.recentPosts]

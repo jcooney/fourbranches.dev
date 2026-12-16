@@ -29,7 +29,7 @@ RIGHT_EDGE = 1140  # keep text inside the safe area
 CARD = [
     ("Four Branches", 450, 285, 86, "#19323D"),
     ("Software consultancy", 450, 383, 36, "#4A5B63"),
-    ("jay@fourbranches.dev", 450, 447, 30, "#2C7D96"),
+    ("hello@fourbranches.dev", 450, 447, 30, "#2C7D96"),
 ]
 
 # The logo mark, lifted from static/images/hero.svg (145x145) and scaled to 300.
