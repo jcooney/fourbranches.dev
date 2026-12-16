@@ -61,16 +61,6 @@
   ],
   "packageRules": [
     {
-      "description": "Only follow even-numbered (LTS) Node majors",
-      "matchDatasources": [
-        "node-version"
-      ],
-      "matchPackageNames": [
-        "node"
-      ],
-      "allowedVersions": "/^\\d*[02468]\\./"
-    },
-    {
       "description": "Automerge Dart Sass minor and patch once the Build check passes. Hugo, Go and Node stay manual because they can change how the site builds or renders.",
       "matchPackageNames": [
         "sass/dart-sass"
