@@ -1,7 +1,7 @@
 baseURL = "https://fourbranches.dev/"
 title = "Four Branches"
 theme = "hugo-profile"
-languageCode = "en-gb"
+locale = "en-gb"
 defaultContentLanguage = "en"
 
 [params]
