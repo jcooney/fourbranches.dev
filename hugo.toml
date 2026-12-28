@@ -6,7 +6,7 @@ defaultContentLanguage = "en"
 
 [params]
   title = "Four Branches"
-  description = "Software consultancy"
+  description = "Software consultancy designing and building reliable backend systems and payment workflows in Go and Java on AWS, from first prototype to production."
   images = ["images/og.png"]
   favicon = "/fav.png"
   animate = true
