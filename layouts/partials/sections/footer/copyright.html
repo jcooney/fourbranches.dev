@@ -15,4 +15,11 @@
             </div>
         </div>
     </div>
+    {{- with .Site.Params.company }}
+    <div class="row justify-content-center pt-3">
+        <div class="col-md-8 text-center small">
+            {{ .legalName }}. Registered in {{ .registeredIn }}, company number {{ .number }}. Registered office: {{ .registeredOffice }}.
+        </div>
+    </div>
+    {{- end }}
 </div>
