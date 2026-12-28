@@ -115,3 +115,10 @@ Clear communication, pragmatic engineering and no surprises.
       enable = false
   [params.terms]
     copyright = "All rights reserved"
+
+  # Shown in the footer. UK limited companies must display these on their website.
+  [params.company]
+    legalName = "Four Branches Software Limited"
+    registeredIn = "England and Wales"
+    number = "17530235"
+    registeredOffice = "Belmont Suite, Paragon Business Park, Chorley New Road, Horwich, Bolton, BL6 6HG"
