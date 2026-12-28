@@ -45,6 +45,8 @@ defaultContentLanguage = "en"
     content = """
 Four Branches is a software consultancy. We help small teams and growing businesses turn ideas into dependable systems, drawing on deep experience in regulated, high-volume environments across fintech, energy and the public sector.
 
+Four Branches is run by [Jay Cooney](https://www.jayeffsee.com/experience/), a lead software engineer with more than 15 years' experience in Go, Java and AWS.
+
 Clear communication, pragmatic engineering and no surprises.
 """
     [params.about.skills]
