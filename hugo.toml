@@ -82,6 +82,7 @@ Clear communication, pragmatic engineering and no surprises.
     [[params.consulting.work]]
       sector = "Government background-checking service"
       text = "A live, regulated microservice platform stabilised as it moved from an external supplier to in-house ownership, with incident response and diagnostics improved across services."
+      technologies = ["Java", "Spring Boot", "JAX-RS", "AWS", "MariaDB"]
     [[params.consulting.work]]
       sector = "Legacy-to-cloud migration"
       text = "Proof-of-concept systems turned into production microservices on Kubernetes, with migration tooling to move legacy data into the new domain model."
