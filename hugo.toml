@@ -59,6 +59,7 @@ Clear communication, pragmatic engineering and no surprises.
     enable = true
     servicesTitle = "What we do"
     workTitle = "Selected work"
+    workIntro = "Projects Jay Cooney worked on in previous roles."
     approachTitle = "How we work"
 
     [[params.consulting.services]]
@@ -77,15 +78,18 @@ Clear communication, pragmatic engineering and no surprises.
     [[params.consulting.work]]
       sector = "EV charging platform"
       text = "Backend design for charging, billing and financial reconciliation. Core services scaled to a 10x increase in transaction volume while holding 99.99% availability."
+      technologies = ["Go", "AWS", "Stripe"]
     [[params.consulting.work]]
       sector = "Government background-checking service"
       text = "A live, regulated microservice platform stabilised as it moved from an external supplier to in-house ownership, with incident response and diagnostics improved across services."
     [[params.consulting.work]]
       sector = "Legacy-to-cloud migration"
       text = "Proof-of-concept systems turned into production microservices on Kubernetes, with migration tooling to move legacy data into the new domain model."
+      technologies = ["Java", "Spring Boot", "Kubernetes"]
     [[params.consulting.work]]
       sector = "Secure identity integration"
       text = "Serverless options evaluated and a working reference implementation delivered for mutual TLS between AWS accounts over PrivateLink, with trade-offs documented."
+      technologies = ["AWS PrivateLink", "Micronaut", "GraalVM", "Spring Cloud Function"]
 
     [[params.consulting.approach]]
       title = "Hands-on"
