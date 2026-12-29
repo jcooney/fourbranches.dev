@@ -3,6 +3,7 @@ title = "Four Branches"
 theme = "hugo-profile"
 locale = "en-gb"
 defaultContentLanguage = "en"
+disableKinds = ["taxonomy", "term"]
 
 [params]
   title = "Four Branches"
@@ -122,3 +123,9 @@ Clear communication, pragmatic engineering and no surprises.
     registeredIn = "England and Wales"
     number = "17530235"
     registeredOffice = "Belmont Suite, Paragon Business Park, Chorley New Road, Horwich, Bolton, BL6 6HG"
+
+  # Used in the structured data in layouts/partials/head/extensions.html.
+  [params.organization]
+    email = "hello@fourbranches.dev"
+    founder = "https://www.jayeffsee.com/#jay"
+    knowsAbout = ["Go", "Java", "AWS", "Distributed systems", "Backend engineering", "Payments", "Cloud and platform engineering", "Technical leadership"]
