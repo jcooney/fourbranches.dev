@@ -78,7 +78,7 @@ Clear communication, pragmatic engineering and no surprises.
     [[params.consulting.work]]
       sector = "EV charging platform"
       text = "Backend design for charging, billing and financial reconciliation. Core services scaled to a 10x increase in transaction volume while holding 99.99% availability."
-      technologies = ["Go", "AWS", "Stripe"]
+      technologies = ["Go", "AWS (SNS, SQS, EventBridge)", "Aurora PostgreSQL", "Event sourcing", "CQRS", "Terraform", "Stripe"]
     [[params.consulting.work]]
       sector = "Government background-checking service"
       text = "A live, regulated microservice platform stabilised as it moved from an external supplier to in-house ownership, with incident response and diagnostics improved across services."
