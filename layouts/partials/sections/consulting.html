@@ -17,11 +17,13 @@
 <section id="work" class="consulting py-4">
   <div class="container">
     <h2 class="text-center">{{ $c.workTitle }}</h2>
+    {{ with $c.workIntro }}<p class="text-center mb-4">{{ . }}</p>{{ end }}
     <div class="row">
       {{ range $c.work }}
       <div class="col-12 col-md-6 mb-4"><div class="card-box h-100">
         <h3>{{ .sector }}</h3>
         <p>{{ .text }}</p>
+        {{ with .technologies }}<p class="small mt-2"><strong>Technologies:</strong> {{ delimit . ", " }}</p>{{ end }}
       </div></div>
       {{ end }}
     </div>
