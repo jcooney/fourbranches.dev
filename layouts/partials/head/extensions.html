@@ -52,3 +52,18 @@
   section.consulting h3 { font-size: 1.15rem; margin-bottom: 0.5rem; color: var(--primary-color); }
   section.consulting p { margin: 0; }
 </style>
+{{- if .IsHome }}
+{{- $params := .Site.Params }}
+{{- $organization := dict
+  "@context" "https://schema.org"
+  "@type" "Organization"
+  "name" .Site.Title
+  "legalName" $params.company.legalName
+  "url" .Site.BaseURL
+  "email" $params.organization.email
+  "description" $params.description
+  "knowsAbout" $params.organization.knowsAbout
+  "founder" (dict "@id" $params.organization.founder)
+}}
+<script type="application/ld+json">{{ $organization | jsonify | safeJS }}</script>
+{{- end }}
